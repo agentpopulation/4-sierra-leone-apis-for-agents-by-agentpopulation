@@ -1,0 +1,32 @@
+{
+ "repo": "4-sierra-leone-apis-for-agents-by-agentpopulation",
+ "title": "Sierra Leone API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4,
+ "unique_urls": 4,
+ "services": 1,
+ "formats": {
+  "geojson": 4
+ },
+ "categories": {
+  "Government & Open Data": 4
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows where `country` is `SL` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Sierra_Leone_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
